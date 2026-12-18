@@ -1,0 +1,35 @@
+RAHUL SHARMA
+Bengaluru, India | rahul.sharma.dev@example.com | +91 98765 43210 | linkedin.com/in/rahulsharma
+
+PROFESSIONAL SUMMARY
+Final-year B.Tech Computer Science student and aspiring Data Scientist / ML Engineer with hands-on experience in Python, Machine Learning, SQL, and building end-to-end NLP and analytics applications. Passionate about turning raw data into measurable product impact.
+
+EDUCATION
+B.Tech in Computer Science and Engineering | RV College of Engineering, Bengaluru (2022 - 2026)
+CGPA: 8.7 / 10.0
+
+TECHNICAL SKILLS
+Programming & Databases: Python, SQL, PostgreSQL, C++, Git, Linux
+Machine Learning & AI: Scikit-Learn, Pandas, NumPy, TensorFlow, NLP, Feature Engineering, Statistics
+Visualization & Tools: Power BI, Tableau, Data Visualization, Docker, FastAPI, REST API, Streamlit
+
+EXPERIENCE
+Data Science Intern | FinTech Analytics Pvt. Ltd., Bengaluru (May 2025 - July 2025)
+- Built a customer churn prediction model using Scikit-Learn and XGBoost, improving recall by 18% over the baseline model.
+- Automated weekly SQL and Python reporting pipelines, reducing manual data preparation time by 6 hours per week.
+- Designed interactive Power BI dashboards tracking 12+ KPIs for the product leadership team.
+
+PROJECTS
+1. Smart Resume Analyzer & Job Recommender (Python, Streamlit, Scikit-Learn, NLP)
+   - Engineered a TF-IDF and cosine similarity matching engine across 300+ job descriptions with 88% relevance in user testing.
+   - Implemented a rule-based parser extracting 150+ technical skills and generating interactive gap analysis charts in Plotly.
+   - Added automated resume scoring across 6 weighted criteria with downloadable CSV and text reports.
+2. Real-Time Sentiment Classifier for Product Reviews (Python, TensorFlow, FastAPI, Docker)
+   - Trained a deep learning text classifier on 50,000+ customer reviews achieving 91% validation accuracy.
+   - Deployed the inference service as a containerized REST API using FastAPI and Docker, handling 200+ requests/min.
+   - Integrated GitHub Actions CI/CD pipelines and automated unit tests to validate model endpoints before deployment.
+
+CERTIFICATIONS
+- Machine Learning Specialization - Coursera (DeepLearning.AI & Stanford)
+- SQL for Data Science - HackerRank (Gold Badge)
+- AWS Cloud Practitioner Essentials
